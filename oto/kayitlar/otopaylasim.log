@@ -2171,3 +2171,11 @@
 2026-11-29 19:56:22,113 | 2026-11-27_2030_hasbihal_dil-gonul-lisan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-11-29 19:57:25,923 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
 2026-11-29 19:57:27,102 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-11-29 20:04:44,733 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-11-29 20:04:52,460 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-11-29 20:05:56,278 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-11-29 20:06:02,797 | 2026-11-27_1900_tez_614148: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-11-29 20:07:06,642 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-11-29 20:07:07,927 | 2026-11-27_2030_hasbihal_dil-gonul-lisan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-11-29 20:08:10,997 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-11-29 20:08:12,249 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
