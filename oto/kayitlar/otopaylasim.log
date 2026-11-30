@@ -2594,3 +2594,4 @@
 2026-11-30 06:20:29,365 | 2026-11-27_2030_hasbihal_dil-gonul-lisan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-11-30 06:21:23,153 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
 2026-11-30 06:21:24,371 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-11-30 06:28:47,250 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
