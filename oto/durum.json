@@ -312,7 +312,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-11-30T19:25:25+03:00"
+      "hata_zamani": "2026-11-30T19:34:57+03:00"
     },
     "2026-11-27_1900_tez_614148:ed6964281668fc28068724175688e979dae1261fe25921c78a265db396076842": {
       "klasor": "2026-11-27_1900_tez_614148",
@@ -321,7 +321,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-11-30T19:26:59+03:00"
+      "hata_zamani": "2026-11-30T19:36:09+03:00"
     },
     "2026-11-27_2030_hasbihal_dil-gonul-lisan:4eedda02fcb07b003b220e868a3e41f094272053ebf6889e022f5b48b5c0603a": {
       "klasor": "2026-11-27_2030_hasbihal_dil-gonul-lisan",
@@ -330,7 +330,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-11-30T19:28:15+03:00"
+      "hata_zamani": "2026-11-30T19:37:26+03:00"
     },
     "2026-11-27_2100_osm_calap-gonul:6fcc73e58edd6f22cd7ac60dafee196e7cc6bd606ff8a77e07ecca6537957028": {
       "klasor": "2026-11-27_2100_osm_calap-gonul",
@@ -339,7 +339,44 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-11-30T19:29:40+03:00"
+      "hata_zamani": "2026-11-30T19:38:42+03:00"
+    },
+    "2026-11-28_1900_tez_757765:c9c934930ba9dc8a203d9c8b5b9a9bde78a7d6a8f99d929c4d7cf6e6c7251e17": {
+      "klasor": "2026-11-28_1900_tez_757765",
+      "ozet": "c9c934930ba9dc8a203d9c8b5b9a9bde78a7d6a8f99d929c4d7cf6e6c7251e17",
+      "hesap": "tez",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0
+    },
+    "2026-11-29_1900_tez_607459:6df676778a3b4a1cfd09b9c90641e1450b08b33bd5fcf2dd89faf978a9482c3b": {
+      "klasor": "2026-11-29_1900_tez_607459",
+      "ozet": "6df676778a3b4a1cfd09b9c90641e1450b08b33bd5fcf2dd89faf978a9482c3b",
+      "hesap": "tez",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0
+    },
+    "2026-11-30_1700_en_kapsam-disi:4a759966d949360b9d045be700bc5d2c7fdbe8bfa56c8747203a74f72cc2eac8": {
+      "klasor": "2026-11-30_1700_en_kapsam-disi",
+      "ozet": "4a759966d949360b9d045be700bc5d2c7fdbe8bfa56c8747203a74f72cc2eac8",
+      "hesap": "en",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0
+    },
+    "2026-11-30_1900_tez_230695-reel:b14176139c3aacc0bfb4b1cbe646444e1af72dc668c1408a3c2bec31adaabb67": {
+      "klasor": "2026-11-30_1900_tez_230695-reel",
+      "ozet": "b14176139c3aacc0bfb4b1cbe646444e1af72dc668c1408a3c2bec31adaabb67",
+      "hesap": "tez",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0
+    },
+    "2026-11-30_1930_tr_kapsam-disi:5b5570d72ed78737fad5a2e836bbf70230b9147f971d4327d7d224366dcd9ee2": {
+      "klasor": "2026-11-30_1930_tr_kapsam-disi",
+      "ozet": "5b5570d72ed78737fad5a2e836bbf70230b9147f971d4327d7d224366dcd9ee2",
+      "hesap": "tr",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0,
+      "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
+      "hata_zamani": "2026-11-30T19:39:47+03:00"
     }
   },
   "tokenlar": {
