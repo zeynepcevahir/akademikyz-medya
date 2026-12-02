@@ -5250,3 +5250,6 @@
 2026-12-02 15:40:51,312 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-02 15:42:57,303 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-02 15:42:59,230 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-02 15:46:23,117 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-02 15:46:32,406 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-02 15:48:57,128 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
