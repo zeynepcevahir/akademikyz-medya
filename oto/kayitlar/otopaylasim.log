@@ -6453,3 +6453,4 @@
 2026-12-03 21:50:43,163 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-03 21:50:44,456 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-03 21:58:41,059 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-03 22:29:02,452 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
