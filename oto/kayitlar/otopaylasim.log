@@ -5934,3 +5934,14 @@
 2026-12-03 08:29:41,437 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-03 08:30:56,845 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-03 08:30:58,581 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-03 08:36:20,060 | Artık temizliği tamamlanamadı: Uzak klasör temizliği başarısız.
+2026-12-03 08:36:43,675 | 2026-11-27_1700_en_haftalik-cikti: GitHub medya deposu işlemi başarısız: git pull
+2026-12-03 08:36:43,677 | 2026-11-27_1700_en_haftalik-cikti: 1. deneme başarısız; 15 dakika beklenecek.
+2026-12-03 08:38:09,000 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-03 08:38:17,555 | 2026-11-27_1900_tez_614148: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-03 08:39:31,941 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-03 08:39:33,337 | 2026-11-27_2030_hasbihal_dil-gonul-lisan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-03 08:40:47,172 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-12-03 08:40:48,775 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-03 08:42:02,922 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
+2026-12-03 08:42:04,484 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
