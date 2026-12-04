@@ -7303,3 +7303,6 @@
 2026-12-04 23:40:48,966 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
 2026-12-04 23:40:50,525 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-04 23:42:34,776 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
+2026-12-04 23:48:09,866 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-04 23:48:22,026 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-04 23:49:26,868 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
