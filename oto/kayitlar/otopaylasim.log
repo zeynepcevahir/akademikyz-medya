@@ -8224,3 +8224,4 @@
 2026-12-05 18:45:20,694 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-05 18:46:25,078 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-05 18:46:26,261 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-05 18:52:40,770 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
