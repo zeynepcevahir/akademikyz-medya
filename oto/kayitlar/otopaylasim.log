@@ -1168,3 +1168,4 @@
 2026-12-07 23:24:23,921 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-07 23:25:38,139 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-07 23:25:39,880 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-07 23:45:47,880 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
