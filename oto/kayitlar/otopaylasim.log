@@ -3410,3 +3410,4 @@
 2026-12-10 10:01:37,243 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-10 10:03:01,245 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
 2026-12-10 10:11:56,103 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-10 10:21:21,207 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
