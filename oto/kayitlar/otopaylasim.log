@@ -4311,3 +4311,11 @@
 2026-12-11 18:53:45,505 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-11 19:01:50,145 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-11 19:01:51,629 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-11 19:14:10,605 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-11 19:14:21,518 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-11 19:24:36,587 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-11 19:24:45,113 | 2026-11-27_1900_tez_614148: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-11 19:32:49,359 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-11 19:32:51,050 | 2026-11-27_2030_hasbihal_dil-gonul-lisan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-11 19:38:35,260 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-12-11 19:38:36,924 | 2026-11-27_2100_osm_calap-gonul: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
