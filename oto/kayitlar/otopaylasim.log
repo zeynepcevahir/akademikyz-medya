@@ -4360,3 +4360,6 @@
 2026-12-11 23:04:59,939 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
 2026-12-11 23:05:08,414 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-11 23:06:12,212 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-11 23:16:13,929 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-11 23:16:22,540 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-11 23:17:26,349 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
