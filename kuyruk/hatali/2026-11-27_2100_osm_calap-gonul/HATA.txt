@@ -1,0 +1,2 @@
+Zaman: 2026-12-12T17:40:30+03:00
+Hata: HTTP bağlantısı kurulamadı veya zaman aşımına uğradı.
