@@ -5407,3 +5407,13 @@
 2026-12-12 17:41:35,589 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-12 17:42:39,189 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
 2026-12-12 17:42:42,917 | 2026-11-30_2030_hasbihal_afv: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-12 17:48:04,816 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-12 17:48:14,634 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-12 17:49:18,893 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-12 17:49:27,137 | 2026-11-27_1900_tez_614148: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-12 17:50:40,453 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
+2026-12-12 17:50:41,950 | 2026-11-30_1930_tr_kapsam-disi: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-12 17:51:45,886 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-12 17:51:49,723 | 2026-11-30_2030_hasbihal_afv: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-12 17:52:53,014 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-12-12 17:52:54,390 | 2026-12-01_2100_osm_dag-ne-kadar-yuksek-ise: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
