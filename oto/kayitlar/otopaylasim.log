@@ -7022,3 +7022,4 @@
 2026-12-13 23:35:13,597 | 2026-12-01_1230_tr_arama-gunlugu: 2. deneme başarısız; 60 dakika beklenecek.
 2026-12-13 23:36:16,556 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
 2026-12-13 23:36:18,001 | 2026-12-01_2030_hasbihal_yorgunluk-satir: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-13 23:59:39,537 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
