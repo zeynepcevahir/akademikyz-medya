@@ -7014,3 +7014,11 @@
 2026-12-13 22:35:16,336 | 2026-11-27_1900_tez_614148: 2. deneme başarısız; 60 dakika beklenecek.
 2026-12-13 22:42:30,818 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-13 22:42:39,647 | 2026-12-01_1230_tr_arama-gunlugu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-13 23:08:09,117 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-13 23:08:18,101 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-13 23:14:52,129 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-13 23:14:59,702 | 2026-11-28_1900_tez_757765: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-13 23:35:13,595 | 2026-12-01_1230_tr_arama-gunlugu: GitHub Pages medya adresi 20 dakikada açılmadı.
+2026-12-13 23:35:13,597 | 2026-12-01_1230_tr_arama-gunlugu: 2. deneme başarısız; 60 dakika beklenecek.
+2026-12-13 23:36:16,556 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-13 23:36:18,001 | 2026-12-01_2030_hasbihal_yorgunluk-satir: Instagram yetkilendirmesi başarısız; token'ı denetleyin.

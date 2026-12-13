@@ -312,7 +312,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 2,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-13T22:15:05+03:00"
+      "hata_zamani": "2026-12-13T23:08:18+03:00"
     },
     "2026-11-27_1900_tez_614148:ed6964281668fc28068724175688e979dae1261fe25921c78a265db396076842": {
       "klasor": "2026-11-27_1900_tez_614148",
@@ -349,7 +349,9 @@
       "ozet": "c9c934930ba9dc8a203d9c8b5b9a9bde78a7d6a8f99d929c4d7cf6e6c7251e17",
       "hesap": "tez",
       "durum": "bekliyor",
-      "deneme_sayisi": 0
+      "deneme_sayisi": 0,
+      "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
+      "hata_zamani": "2026-12-13T23:14:59+03:00"
     },
     "2026-11-29_1900_tez_607459:6df676778a3b4a1cfd09b9c90641e1450b08b33bd5fcf2dd89faf978a9482c3b": {
       "klasor": "2026-11-29_1900_tez_607459",
@@ -406,9 +408,10 @@
       "ozet": "fd1e5bfa44a63157e1b4e714c7a51dbc68746cc98f05e437825c03bd03fd4052",
       "hesap": "tr",
       "durum": "bekliyor",
-      "deneme_sayisi": 1,
-      "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-13T22:42:39+03:00"
+      "deneme_sayisi": 2,
+      "son_hata": "GitHub Pages medya adresi 20 dakikada açılmadı.",
+      "hata_zamani": "2026-12-13T23:35:13+03:00",
+      "sonraki_deneme": "2026-12-14T00:35:13+03:00"
     },
     "2026-12-01_1700_en_arama-gunlugu:ed0eab9c4a34626e44aa66659f4de7873f2e3a20bf27df3f83aa6cbe037b3f01": {
       "klasor": "2026-12-01_1700_en_arama-gunlugu",
@@ -431,7 +434,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-13T21:18:48+03:00"
+      "hata_zamani": "2026-12-13T23:36:18+03:00"
     },
     "2026-12-01_2100_osm_dag-ne-kadar-yuksek-ise:a9d32ec6a9d58ce04572042a8050ec9bec560f841d09d35d1328f2079b63bdb8": {
       "klasor": "2026-12-01_2100_osm_dag-ne-kadar-yuksek-ise",
