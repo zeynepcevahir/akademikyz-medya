@@ -7133,3 +7133,12 @@
 2026-12-14 02:46:58,984 | 2026-12-01_2030_hasbihal_yorgunluk-satir: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-14 02:48:01,865 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
 2026-12-14 02:48:03,202 | 2026-12-01_2100_osm_dag-ne-kadar-yuksek-ise: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-14 02:53:20,180 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-14 02:53:28,401 | 2026-11-27_1700_en_haftalik-cikti: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-14 02:54:31,353 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-14 02:54:38,432 | 2026-11-27_1900_tez_614148: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-14 03:14:51,998 | 2026-12-01_1230_tr_arama-gunlugu: GitHub Pages medya adresi 20 dakikada açılmadı.
+2026-12-14 03:15:54,782 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-14 03:15:56,028 | 2026-12-01_2030_hasbihal_yorgunluk-satir: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-14 03:16:48,810 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-12-14 03:16:49,984 | 2026-12-01_2100_osm_dag-ne-kadar-yuksek-ise: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
