@@ -1,0 +1,2 @@
+Zaman: 2026-12-14T18:01:09+03:00
+Hata: Yerel dosya veya yükleme işlemi başarısız.
