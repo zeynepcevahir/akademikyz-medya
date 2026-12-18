@@ -3222,3 +3222,6 @@
 2026-12-18 07:53:00,291 | 2026-12-01_2100_osm_dag-ne-kadar-yuksek-ise: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-18 07:54:13,541 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
 2026-12-18 07:54:14,853 | 2026-12-02_1930_tr_dahil-etme-olcutu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-18 07:58:42,264 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-18 07:58:49,970 | 2026-11-27_1900_tez_614148: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-18 08:03:12,973 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
