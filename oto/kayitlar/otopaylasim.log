@@ -3587,3 +3587,4 @@
 2026-12-25 23:53:13,583 | 2026-12-02_1930_tr_dahil-etme-olcutu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-25 23:54:36,854 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
 2026-12-25 23:54:38,686 | 2026-12-02_2030_hasbihal_husnuzan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-25 23:58:43,379 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
