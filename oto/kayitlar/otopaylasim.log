@@ -6220,3 +6220,13 @@
 =======
 2026-12-28 02:30:06,299 | Artık temizliği tamamlanamadı: Uzak klasör temizliği başarısız.
 >>>>>>> Stashed changes
+2026-12-28 02:35:12,439 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-28 02:35:19,293 | 2026-11-28_1900_tez_757765: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 02:36:42,403 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-28 02:36:43,860 | 2026-12-02_1700_en_dahil-etme-olcutu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 02:38:07,045 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-12-28 02:38:08,514 | 2026-12-02_2100_osm_dervisler-ucar-kuslar: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 02:39:21,583 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
+2026-12-28 02:39:23,071 | 2026-12-03_1930_tr_istemi-bol: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 02:40:48,549 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-28 02:40:50,418 | 2026-12-03_2030_hasbihal_okudukca-acilir: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
