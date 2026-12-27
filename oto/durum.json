@@ -322,7 +322,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 2,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-27T02:28:19+03:00"
+      "hata_zamani": "2026-12-27T02:58:06+03:00"
     },
     "2026-11-27_2030_hasbihal_dil-gonul-lisan:4eedda02fcb07b003b220e868a3e41f094272053ebf6889e022f5b48b5c0603a": {
       "klasor": "2026-11-27_2030_hasbihal_dil-gonul-lisan",
@@ -367,7 +367,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 1,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-27T02:29:43+03:00"
+      "hata_zamani": "2026-12-27T02:59:22+03:00"
     },
     "2026-11-30_1900_tez_230695-reel:b14176139c3aacc0bfb4b1cbe646444e1af72dc668c1408a3c2bec31adaabb67": {
       "klasor": "2026-11-30_1900_tez_230695-reel",
@@ -469,7 +469,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-27T02:51:03+03:00"
+      "hata_zamani": "2026-12-27T03:00:57+03:00"
     },
     "2026-12-02_2030_hasbihal_husnuzan:3a885b3fb2d8f79da575cb4fde51f4064e20f1386e21acaea4c24f785c2bafdf": {
       "klasor": "2026-12-02_2030_hasbihal_husnuzan",
@@ -478,7 +478,16 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-27T02:52:17+03:00"
+      "hata_zamani": "2026-12-27T03:02:13+03:00"
+    },
+    "2026-12-02_2100_osm_dervisler-ucar-kuslar:8dfc679bd16a4a922f798bbb12ef7052756532ad06545d8bc3d04747aacb1b21": {
+      "klasor": "2026-12-02_2100_osm_dervisler-ucar-kuslar",
+      "ozet": "8dfc679bd16a4a922f798bbb12ef7052756532ad06545d8bc3d04747aacb1b21",
+      "hesap": "osm",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0,
+      "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
+      "hata_zamani": "2026-12-27T03:03:28+03:00"
     }
   },
   "tokenlar": {
