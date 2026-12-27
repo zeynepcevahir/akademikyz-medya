@@ -352,7 +352,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-28T02:35:19+03:00"
+      "hata_zamani": "2026-12-28T02:44:35+03:00"
     },
     "2026-11-29_1900_tez_607459:6df676778a3b4a1cfd09b9c90641e1450b08b33bd5fcf2dd89faf978a9482c3b": {
       "klasor": "2026-11-29_1900_tez_607459",
@@ -458,7 +458,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-28T02:36:43+03:00"
+      "hata_zamani": "2026-12-28T02:46:00+03:00"
     },
     "2026-12-02_1900_tez_544658-reel:6a87bb5ec303f2e1b8a42cd710216ce2f398db164002576726e6ad7d1f3755b3": {
       "klasor": "2026-12-02_1900_tez_544658-reel",
@@ -473,9 +473,8 @@
       "hesap": "tr",
       "durum": "bekliyor",
       "deneme_sayisi": 1,
-      "son_hata": "GitHub medya deposu işlemi başarısız: git pull",
-      "hata_zamani": "2026-12-28T02:30:28+03:00",
-      "sonraki_deneme": "2026-12-28T02:45:28+03:00"
+      "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
+      "hata_zamani": "2026-12-28T02:47:25+03:00"
     },
     "2026-12-02_2030_hasbihal_husnuzan:3a885b3fb2d8f79da575cb4fde51f4064e20f1386e21acaea4c24f785c2bafdf": {
       "klasor": "2026-12-02_2030_hasbihal_husnuzan",
@@ -483,9 +482,8 @@
       "hesap": "hasbihal",
       "durum": "bekliyor",
       "deneme_sayisi": 1,
-      "son_hata": "GitHub medya deposu işlemi başarısız: git pull",
-      "hata_zamani": "2026-12-28T02:30:28+03:00",
-      "sonraki_deneme": "2026-12-28T02:45:28+03:00"
+      "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
+      "hata_zamani": "2026-12-28T02:48:39+03:00"
     },
     "2026-12-02_2100_osm_dervisler-ucar-kuslar:8dfc679bd16a4a922f798bbb12ef7052756532ad06545d8bc3d04747aacb1b21": {
       "klasor": "2026-12-02_2100_osm_dervisler-ucar-kuslar",
@@ -494,7 +492,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-28T02:38:08+03:00"
+      "hata_zamani": "2026-12-28T02:49:54+03:00"
     },
     "2026-12-03_1230_tez_479460:34145a0fe830eca01e52061f81cd570fb4e9fe609d488eb6e1bd0317720dc272": {
       "klasor": "2026-12-03_1230_tez_479460",
