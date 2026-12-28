@@ -6689,3 +6689,13 @@
 2026-12-28 11:28:50,448 | 2026-12-02_2030_hasbihal_husnuzan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-28 11:30:13,927 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
 2026-12-28 11:30:15,385 | 2026-12-02_2100_osm_dervisler-ucar-kuslar: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 11:53:38,128 | 2026-11-28_1900_tez_757765: GitHub Pages medya adresi 20 dakikada açılmadı.
+2026-12-28 11:53:38,130 | 2026-11-28_1900_tez_757765: 1. deneme başarısız; 15 dakika beklenecek.
+2026-12-28 11:55:03,000 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-28 11:55:11,825 | 2026-12-01_1700_en_arama-gunlugu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 11:56:25,173 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
+2026-12-28 11:56:26,861 | 2026-12-02_1930_tr_dahil-etme-olcutu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 11:57:49,988 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-28 11:57:51,689 | 2026-12-02_2030_hasbihal_husnuzan: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-28 11:59:15,339 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-12-28 11:59:16,991 | 2026-12-02_2100_osm_dervisler-ucar-kuslar: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
