@@ -8029,3 +8029,13 @@
 2026-12-29 17:07:57,560 | 2026-12-02_2100_osm_dervisler-ucar-kuslar: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
 2026-12-29 17:09:20,874 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
 2026-12-29 17:09:22,381 | 2026-12-03_2030_hasbihal_okudukca-acilir: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-29 17:13:51,201 | API isteği: POST https://graph.facebook.com/v24.0/17841471362312602/media
+2026-12-29 17:13:58,907 | 2026-11-28_1900_tez_757765: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-29 17:15:24,022 | API isteği: POST https://graph.facebook.com/v24.0/17841477202180739/media
+2026-12-29 17:15:32,684 | 2026-12-01_1700_en_arama-gunlugu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-29 17:16:56,479 | API isteği: POST https://graph.facebook.com/v24.0/17841463028324015/media
+2026-12-29 17:16:58,057 | 2026-12-02_1930_tr_dahil-etme-olcutu: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-29 17:18:31,927 | API isteği: POST https://graph.facebook.com/v24.0/17841435490412157/media
+2026-12-29 17:18:33,637 | 2026-12-02_2100_osm_dervisler-ucar-kuslar: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
+2026-12-29 17:19:57,465 | API isteği: POST https://graph.facebook.com/v24.0/17841444113113164/media
+2026-12-29 17:19:58,910 | 2026-12-03_2030_hasbihal_okudukca-acilir: Instagram yetkilendirmesi başarısız; token'ı denetleyin.
