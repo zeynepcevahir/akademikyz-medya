@@ -352,7 +352,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 1,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-29T02:33:12+03:00"
+      "hata_zamani": "2026-12-29T03:02:52+03:00"
     },
     "2026-11-29_1900_tez_607459:6df676778a3b4a1cfd09b9c90641e1450b08b33bd5fcf2dd89faf978a9482c3b": {
       "klasor": "2026-11-29_1900_tez_607459",
@@ -424,7 +424,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 1,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-29T02:34:37+03:00"
+      "hata_zamani": "2026-12-29T03:04:27+03:00"
     },
     "2026-12-01_1900_tez_439011-reel:33d92f778df089072c2c5922379da4cec80e95742e6561446fe7427e2d7b131c": {
       "klasor": "2026-12-01_1900_tez_439011-reel",
@@ -485,7 +485,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 2,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-29T02:35:52+03:00"
+      "hata_zamani": "2026-12-29T03:05:42+03:00"
     },
     "2026-12-02_2100_osm_dervisler-ucar-kuslar:8dfc679bd16a4a922f798bbb12ef7052756532ad06545d8bc3d04747aacb1b21": {
       "klasor": "2026-12-02_2100_osm_dervisler-ucar-kuslar",
@@ -494,7 +494,7 @@
       "durum": "bekliyor",
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
-      "hata_zamani": "2026-12-29T02:37:17+03:00"
+      "hata_zamani": "2026-12-29T03:07:07+03:00"
     },
     "2026-12-03_1230_tez_479460:34145a0fe830eca01e52061f81cd570fb4e9fe609d488eb6e1bd0317720dc272": {
       "klasor": "2026-12-03_1230_tez_479460",
@@ -535,6 +535,22 @@
       "deneme_sayisi": 0,
       "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
       "hata_zamani": "2026-12-28T08:34:42+03:00"
+    },
+    "2026-12-03_2100_osm_eyyublayin-sabr-eyle:f358ef783eba05d677c5dfe5f16cb17a90b02a28928479cc7be73cfac2e35d67": {
+      "klasor": "2026-12-03_2100_osm_eyyublayin-sabr-eyle",
+      "ozet": "f358ef783eba05d677c5dfe5f16cb17a90b02a28928479cc7be73cfac2e35d67",
+      "hesap": "osm",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0
+    },
+    "2026-12-04_1230_tr_gorusme-gundemi:0bb7102bda972c87040b88ec76c231b99277c837ccc4df779b403dae210b68ca": {
+      "klasor": "2026-12-04_1230_tr_gorusme-gundemi",
+      "ozet": "0bb7102bda972c87040b88ec76c231b99277c837ccc4df779b403dae210b68ca",
+      "hesap": "tr",
+      "durum": "bekliyor",
+      "deneme_sayisi": 0,
+      "son_hata": "Instagram yetkilendirmesi başarısız; token'ı denetleyin.",
+      "hata_zamani": "2026-12-29T03:08:32+03:00"
     }
   },
   "tokenlar": {
